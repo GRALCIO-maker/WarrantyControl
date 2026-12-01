@@ -19,3 +19,11 @@ captures/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Spring Boot / Maven
+backend/target/
+backend/.env
+.env
+
+# Local configuration and secrets
+**/application-local.properties
